@@ -127,6 +127,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/KartikRaj9625/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/KartikRaj9625/Leetcode/tree/master/0412-fizz-buzz) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/KartikRaj9625/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1143-longest-common-subsequence](https://github.com/KartikRaj9625/Leetcode/tree/master/1143-longest-common-subsequence) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/KartikRaj9625/Leetcode/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 ## Queue
 |  |
@@ -334,6 +335,7 @@
 | [0198-house-robber](https://github.com/KartikRaj9625/Leetcode/tree/master/0198-house-robber) |
 | [0509-fibonacci-number](https://github.com/KartikRaj9625/Leetcode/tree/master/0509-fibonacci-number) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/KartikRaj9625/Leetcode/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1143-longest-common-subsequence](https://github.com/KartikRaj9625/Leetcode/tree/master/1143-longest-common-subsequence) |
 ## Memoization
 |  |
 | ------- |
@@ -363,4 +365,8 @@
 |  |
 | ------- |
 | [0127-word-ladder](https://github.com/KartikRaj9625/Leetcode/tree/master/0127-word-ladder) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/KartikRaj9625/Leetcode/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
