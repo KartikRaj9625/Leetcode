@@ -94,6 +94,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/KartikRaj9625/Leetcode/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/KartikRaj9625/Leetcode/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/KartikRaj9625/Leetcode/tree/master/0062-unique-paths) |
 | [0189-rotate-array](https://github.com/KartikRaj9625/Leetcode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/KartikRaj9625/Leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/KartikRaj9625/Leetcode/tree/master/0268-missing-number) |
@@ -330,6 +331,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/KartikRaj9625/Leetcode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/KartikRaj9625/Leetcode/tree/master/0055-jump-game) |
+| [0062-unique-paths](https://github.com/KartikRaj9625/Leetcode/tree/master/0062-unique-paths) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KartikRaj9625/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/KartikRaj9625/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0198-house-robber](https://github.com/KartikRaj9625/Leetcode/tree/master/0198-house-robber) |
@@ -369,4 +371,8 @@
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/KartikRaj9625/Leetcode/tree/master/1143-longest-common-subsequence) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/KartikRaj9625/Leetcode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
