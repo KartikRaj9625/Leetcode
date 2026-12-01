@@ -31,6 +31,7 @@
 | [0778-swim-in-rising-water](https://github.com/KartikRaj9625/Leetcode/tree/master/0778-swim-in-rising-water) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/KartikRaj9625/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0853-car-fleet](https://github.com/KartikRaj9625/Leetcode/tree/master/0853-car-fleet) |
+| [0860-lemonade-change](https://github.com/KartikRaj9625/Leetcode/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/KartikRaj9625/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [0905-sort-array-by-parity](https://github.com/KartikRaj9625/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0994-rotting-oranges](https://github.com/KartikRaj9625/Leetcode/tree/master/0994-rotting-oranges) |
@@ -359,6 +360,7 @@
 | ------- |
 | [0055-jump-game](https://github.com/KartikRaj9625/Leetcode/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/KartikRaj9625/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0860-lemonade-change](https://github.com/KartikRaj9625/Leetcode/tree/master/0860-lemonade-change) |
 ## Design
 |  |
 | ------- |
